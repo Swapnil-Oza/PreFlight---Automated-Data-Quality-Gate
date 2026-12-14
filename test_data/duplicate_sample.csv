@@ -1,0 +1,13 @@
+order_id,order_date,customer_name,category,amount
+ORD-3001,2026-12-01,Aiden Brooks,Electronics,299.00
+ORD-3002,2026-12-02,Bella Cruz,Clothing,115.00
+ORD-3003,2026-12-03,Caleb Diaz,Food,54.25
+ORD-3004,2026-12-04,Diana Prince,Electronics,420.00
+ORD-3004,2026-12-04,Diana Prince,Electronics,685.00
+ORD-3005,2026-12-05,Ethan Hunt,Office,875.00
+ORD-3006,2026-12-06,Fiona Shaw,Clothing,210.00
+ORD-3007,2026-12-07,George Mason,Food,78.40
+ORD-3008,2026-12-08,Hannah Abbott,Office,412.00
+ORD-3009,2026-12-09,Ian Malcolm,Electronics,1240.00
+ORD-3010,2026-12-10,Julia Vance,Clothing,95.00
+ORD-3011,2026-12-11,Kevin Tran,Office,160.00

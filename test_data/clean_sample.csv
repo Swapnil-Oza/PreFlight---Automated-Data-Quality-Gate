@@ -1,0 +1,9 @@
+  Order ID  ,order_date , customer_name , Category,Amt ($)
+ORD-1001,12/05/2026,  Alice Johnson  ,Electronics,149.99
+ORD-1002,2026-12-05,Bob   Smith,Clothing,89.50
+ORD-1003,11/24/2026,  Carla Mendez,Food,42.25
+ORD-1004,12/18/2026,David   Lee  ,Office,310.00
+ORD-1005,Dec 03 2026,Elena Vance,Electronics,1299.00
+ORD-1006,2026/12/01,  Frank Castle  ,Clothing,195.75
+ORD-1007,11/28/2026,Grace Hopper,Office,520.40
+ORD-1008,2026-12-09,  Henry   Ford,Food,64.80

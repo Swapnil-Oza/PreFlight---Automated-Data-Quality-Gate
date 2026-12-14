@@ -1,0 +1,11 @@
+order_id,order_date,customer_name,category,amount
+ORD-2001,2026-12-01,Maya Lin,Electronics,450.00
+,2026-12-02,Noah Patel,Clothing,120.00
+ORD-2003,2026-12-03,Olivia Grant,Office,-250.00
+ORD-2004,2026-12-04,Peter Parker,Electronics,75000.00
+ORD-2005,2026-12-05,Quinn Reed,Food,0.00
+ORD-2006,2026-12-06,Rachel Zane,Office,890.00
+ORD-2007,2026-12-07,Sam Wilson,Clothing,145.00
+ORD-2008,2026-12-08,Tina Fey,Food,62.30
+ORD-2009,2026-12-09,Uma Thurman,Electronics,320.00
+ORD-2010,2026-12-10,Victor Stone,Office,215.50
